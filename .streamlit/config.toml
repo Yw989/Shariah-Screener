@@ -1,0 +1,13 @@
+[theme]
+base = "dark"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+primaryColor = "#F59E0B"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap, sans-serif"
+
+# Badge colours (used by :green-badge[...] etc. in app.py)
+greenColor = "#22C55E"
+redColor = "#EF4444"
+orangeColor = "#FB923C"
+grayColor = "#94A3B8"
